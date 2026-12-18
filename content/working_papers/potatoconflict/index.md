@@ -15,7 +15,7 @@ external_link: "https://www.jorismueller.com/files/Agricultural_productivity_con
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Manuscript"
+publication: "CESifo Working Paper No. 13240"
 publication_short: ""
 
 abstract: "
@@ -32,6 +32,8 @@ neighboring areas. <br/>
 
 *Media coverage: marginalrevolution.com* <br/>
 
+*[[CESifo working paper]](https://www.ifo.de/en/cesifo/publications/2026/working-paper/long-run-effects-agricultural-productivity-conflict-1400-1900)* <br/>
+
 [[pdf]](https://www.jorismueller.com/files/Agricultural_productivity_conflict_latest_draft.pdf/)"
 
 summary: "
@@ -47,6 +49,8 @@ in areas that ever experienced conflict. We find no evidence that conflict reloc
 neighboring areas. <br/>
 
 *Media coverage: marginalrevolution.com* <br/>
+
+*[[CESifo working paper]](https://www.ifo.de/en/cesifo/publications/2026/working-paper/long-run-effects-agricultural-productivity-conflict-1400-1900)* <br/>
 
 [[pdf]](https://www.jorismueller.com/files/Agricultural_productivity_conflict_latest_draft.pdf/)"
 

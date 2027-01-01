@@ -1,7 +1,7 @@
 ---
-title: "State-building and the Structure of Bureaucracy"
-authors: ["with Richard Bluhm","Ameet Morjaria"] 
-date: 2023-03-15
+title: "Hegemonic Resource Competition"
+authors: ["with David Kreitmeir", "Paul Schaudt"]
+date: 2027-01-01
 
 # Optional external URL for project (replaces project detail page).
 # external_link: ""

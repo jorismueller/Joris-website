@@ -13,7 +13,7 @@ external_link: "https://www.jorismueller.com/files/chinaaid_latest_draft.pdf"
 publication_types: ["0"]
 
 # Publication name and optional abbreviated publication name.
-publication: "job market paper"
+publication: "Review of Economics and Statistics (accepted)"
 publication_short: ""
 
 abstract: "
